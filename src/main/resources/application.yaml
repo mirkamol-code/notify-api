@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: dev-sms-api
+server:
+  port: 8080
+  servlet:
+    context-path: /api/v1
+dev:
+  sms:
+    base-url: https://devsms.uz/api
+    token: ${DEVSMS_TOKEN}
+    from: "4546"
+    callback-url: "https://your-domain.com/sms-callback"
